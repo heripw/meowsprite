@@ -1,0 +1,15 @@
+# macOS & Finder
+.DS_Store
+._*
+
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Built & Archived App Binaries (upload via GitHub Releases)
+build/
+releases/
+superseded/
